@@ -46,7 +46,7 @@ As the vessel had not yet fully left ITA Basilica space, ORRI field researchers 
 
     Further examination of recovered navigational data revealed that the commanded destination did not correspond to any registered station, vessel, waypoint, or any other navigational destination within [ignore]100,000,000[ignore off] kilometers of the Neptune Corridor. The coordinates placed the vessel on a trajectory toward an unknown point beyond the established shipping lanes.[linebreak]
 
-    Of particular note, the transmitted course correction contained no identifying information, authorization code, source origin, or override code. ORRI researchers were unable to determine how the command had been received or executed, as the hardware of this particular vessel will only execute external commands if identifying information and at least two other criteria are present.[linebreak][gopage "d" "Incident D >"]
+    Of particular note, the transmitted course correction contained no identifying information, authorization code, source origin, or override code. ORRI researchers were unable to determine how the command had been executed, as the hardware of this particular vessel will only execute commands of an external origin if identifying information and at least two other criteria are present.[linebreak][gopage "d" "Incident D >"]
 [page end]
 
 [page "d"]
