@@ -28,7 +28,7 @@ Approximately 10 minutes into her journey, /Marketman,/ a Mars\-class Starliner 
 
 [speed 179 override]Hello.Hello.Hello.Hello.Hello.[speeddefault][linebreak]
 
-As the vessel had not yet fully left ITA Basilica space, ORRI field researchers interviewed many civilians who were inside of the station, and were proven to be standing near windows facing the message. However, none reported finding any witnesses. Review of external station cameras proved futile.[linebreak][gopage "c" "Incident C >"]
+As the vessel had not yet fully left ITA Basilica space, ORRI field researchers interviewed many civilians who were inside of the station, and were proven to be standing near windows facing the message. However, none reported finding any witnesses. Review of external station cameras were inconclusive.[linebreak][gopage "c" "Incident C >"]
 [page end]
 
 [page "c"]
